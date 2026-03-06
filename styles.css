@@ -44,25 +44,29 @@ main {
     grid-row-start: 2;
 }
 .masonry {
+    flex-basis: 100%;
     display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(7, 1fr);
     gap: 10px;
 }
 .masonry .grid-item {
-    grid-column-start: 1;
     background: white;
     padding: 10px;
     border-radius: 5px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    grid-column-start: 2 span 1;
 }
 .masonry .wide {
-    grid-column-start: 2 span 2;
+    grid-column: span 2;
 }
 .masonry .tall {
+    grid-row: span 2;
 }
 .masonry .large {
+    grid-area: span 2 / span 2;
 }
 .masonry .small {
+    grid-area: span 1 / span 1;
 }
 aside {
     background: #f39c12;
